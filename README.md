@@ -1,45 +1,38 @@
-# Bunmi-Sijuwade
-Product Manager × Builder × AI Prototyper
+# Bunmi Sijuwade
 
+**AI Product Leader · Technical Product Manager · Founder of NodSay · Creative Technologist**
 
-I translate complex technical systems into intuitive user experiences. 13+ years in enterprise commerce platforms (Salesforce Commerce Cloud, ActionIQ CDP, Dynamic Yield, Salsify PIM) managing global ecommerce stacks and leading cross-functional teams. Currently building AI-powered products and exploring the intersection of product management and rapid prototyping.
+I'm Bunmi (Adebunmi) Sijuwade, based in Brooklyn, New York City. I design, build and ship AI products, backed by 13+ years of technical product leadership in digital commerce at Alexander Wang, Kiehl's, Estée Lauder and Ezra Coaching.
 
+**[See my portfolio](https://bunmi-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/bunmi-sijuwade/) · [Substack](https://substack.com/@bunmisijuwade)
 
-What I'm Building
+## What I'm building
 
-[MatchMyStyle](https://github.com/BunmiSijuwade/MatchMyStyle)
-AI-powered personal styling app using Claude AI for natural language style analysis
-Stack: React, Claude AI (Anthropic API), Lovable, GitHub
-Focus: Building intelligent product search with aesthetic tagging and brand intelligence layers
+### [MatchMyStyle](https://matchmystyle.app/)
+See a look online, shop it in your size. Upload an outfit photo and it finds matches for each piece, new or vintage.
+- **Runs on:** Google Gemini, Shopify catalog MCP, my own MCP server, Lovable Cloud
+- **Code:** [matchmystyle](https://github.com/BunmiSijuwade/matchmystyle)
 
+### NodSay
+My solo AI lab. Three live apps that help people take their next step at work.
+- **[NodSay Next Stop](https://nextstop.nodsaycoach.com/):** free and NYC-paid job training, in one place. Runs on Gemini and NYC Open Data.
+- **[NodSay Shift](https://shift.nodsaycoach.com/):** a free AI job coach for NYC retail, restaurant, hotel and warehouse workers. Runs on OpenAI GPT.
+- **[NodSay Coach](https://nodsaycoach.com/):** AI coaching for workplace and wellness, one change at a time. Runs on Claude.
 
-[MemoryCube](https://github.com/BunmiSijuwade/MemoryCube)
-Interactive 3D memory platform that transforms photos into spatial experiences
-Stack: React + TypeScript, Three.js, Supabase, Vercel
-Status: v0.1 shipped, exploring collaborative memory features
+### [MemoryCube](https://memorycube.lovable.app/)
+Places and photos become a 3D story. It started as my 2011 NYU Tisch ITP thesis, and I rebuilt and shipped it in 2026.
+- **Runs on:** Google Gemini, React, TypeScript, Three.js, Supabase
+- **Code:** [memory-cube-keeper](https://github.com/BunmiSijuwade/memory-cube-keeper)
 
+## Background
 
-[Coupon Code Generator](https://www.behance.net/gallery/77482481/Coupon-Code-Generator) (Estée Lauder, 2013)
-Internal application that automates bulk offer code generation across brands
-Stack: Axure (rapid prototyping)
-Impact: Eliminated manual engineering work, enabled marketing teams to self-serve
+- **Alexander Wang** (Lead PM, Global DTC & Omnichannel): AI search that raised search conversion 28% and cut zero-result searches 42%. Also led customer data, loyalty and personalization work.
+- **Ezra Coaching** (Lead Technical PM): first product manager across three B2B SaaS apps. Cut time to first coaching session by 35%.
+- **Kiehl's / L'Oréal** (Global Digital DTC PM): U.S. delivery lead for the AI Instant Skin Reader. Worked on a Salesforce Commerce Cloud program across 40+ markets, plus Salsify PIM and OpenText DAM.
+- **Estée Lauder Companies** (Global Digital eCommerce PM): release management for 260+ sites and 30+ brands. Also built internal tools, including a [coupon code generator](https://www.behance.net/gallery/77482481/Coupon-Code-Generator) prototyped in Axure.
 
+## How I work
 
-Background
+I make the product calls and write the rules, then build with Lovable and Claude in the same GitHub repo. I review every change, and tests and evals check the work.
 
-Alexander Wang (Lead PM, Global DTC & Omnichannel) — Built a full omnichannel stack: SFCC, ActionIQ CDP, Dynamic Yield with offshore engineers. Shipped 28% conversion lift via AI-powered search optimization.
-
-Ezra Coaching (Lead Technical PM) — Led product strategy for B2B SaaS coaching platform serving Fortune 500 clients (Starbucks, Microsoft, McDonald's, AstraZeneca). Managed 30+ engineers across Backend, Frontend, QA, UX. Used PowerBI analytics to reduce user drop-off by 40% and optimize engagement.
-
-Kiehl's/L'Oréal (Senior PM, Global Ecommerce) — Led SFCC replatforming across 12 international markets. Spearheaded AI-powered Instant Skin Reader using ML to analyze skin concerns and generate personalized product recommendations. Implemented Salsify PIM + OpenText DAM (NextGenLora program).
-
-Estée Lauder Companies (PM, Global Ecommerce Platforms) — Managed 260+ global sites. Built internal tools like the Coupon Code Generator (Axure) that automated bulk offer code creation and eliminated manual engineering bottlenecks.
-
-
-Technical Approach
-I build prototypes first — wireframes, clickable prototypes, working code — to align teams before production. My sweet spot is taking data-heavy enterprise platforms and designing interfaces that feel intuitive, not overwhelming. Currently applying this methodology to AI products, using Claude and frontier models to rapidly prototype and iterate on UX.
-Skills: Product management, enterprise SaaS, prompt engineering, Python, React, data visualization, platform integrations, stakeholder alignment
-
-📍 Brooklyn, NY
-🎓 M.P.S. Interactive Telecommunications (NYU) | B.S. Computer Information Systems (LIU)
-🔗 [LinkedIn](https://www.linkedin.com/in/bunmi-sijuwade/)
+🎓 MPS, NYU Tisch ITP · BS, Computer Information Systems, LIU · Certified Scrum Master
